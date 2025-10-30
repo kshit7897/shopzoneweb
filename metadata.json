@@ -1,0 +1,5 @@
+{
+  "name": "ShopZone",
+  "description": "A fully functional, responsive e-commerce web app built with React, TypeScript, and Tailwind CSS, featuring a modern dark and teal theme. Users can browse products, filter and sort them, manage a shopping cart, and simulate a checkout process.",
+  "requestFramePermissions": []
+}
